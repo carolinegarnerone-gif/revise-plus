@@ -1,0 +1,6 @@
+{
+  "name": "Révise+",
+  "description": "Application mobile-first de révision et d'organisation scolaire pour les collégiens préparant le brevet des collèges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
